@@ -1,5 +1,8 @@
 # wifi-proxy
 
+[![Platform: ESP32-S3 · ESP-IDF](https://img.shields.io/badge/espressif-ESP32--S3%20%C2%B7%20ESP--IDF-lightgrey?logo=espressif&logoColor=white)](#development-setup)
+[![Platform: macOS · UI simulator](https://img.shields.io/badge/apple-macOS%20%C2%B7%20UI%20simulator-lightgrey?logo=apple&logoColor=white)](#macos-ui-simulator)
+
 Firmware for a LilyGo T-Display S3 AMOLED Plus that acts as a small home guest
 Wi-Fi gateway. The device joins your existing 2.4 GHz home Wi-Fi as a client,
 publishes a separate guest SSID, and uses a captive portal to grant timed guest
